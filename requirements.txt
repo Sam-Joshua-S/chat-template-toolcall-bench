@@ -1,0 +1,5 @@
+# python validate.py uses only the standard library.
+# The scanner below is optional and matches the 16 Nov 2026 leaderboard run.
+#   pip install -r requirements.txt && python scan.py --repos repos.json --out-dir out/
+transformers==5.22.2
+huggingface_hub

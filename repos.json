@@ -1,0 +1,289 @@
+[
+  {
+    "repo_id": "zai-org/GLM-5.3",
+    "downloads": 1761619,
+    "likes": 2455,
+    "last_modified": "2026-10-14",
+    "survey_hash": "fe034e90dc"
+  },
+  {
+    "repo_id": "ornith-ai/Ornith-1.0-35B",
+    "downloads": 1477670,
+    "likes": 519,
+    "last_modified": "2026-06-25",
+    "survey_hash": "4bad019e10"
+  },
+  {
+    "repo_id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+    "downloads": 1337614,
+    "likes": 840,
+    "last_modified": "2026-08-24",
+    "survey_hash": "f044a80666"
+  },
+  {
+    "repo_id": "zai-org/GLM-5",
+    "downloads": 1167565,
+    "likes": 2142,
+    "last_modified": "2026-08-11",
+    "survey_hash": "a487d69d87"
+  },
+  {
+    "repo_id": "kindlingai/glm-5.3-exlr8-k2-k3-k4",
+    "downloads": 1034567,
+    "likes": 30,
+    "last_modified": "2026-10-26",
+    "survey_hash": "c67c9a0a80"
+  },
+  {
+    "repo_id": "MiniMaxAI/MiniMax-M2.5",
+    "downloads": 1027114,
+    "likes": 1532,
+    "last_modified": "2026-10-26",
+    "survey_hash": "6c14122c09"
+  },
+  {
+    "repo_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+    "downloads": 1017410,
+    "likes": 386,
+    "last_modified": "2026-08-24",
+    "survey_hash": "7c8819ddab"
+  },
+  {
+    "repo_id": "openbmb/MiniCPM5-2B",
+    "downloads": 1016762,
+    "likes": 1855,
+    "last_modified": "2026-11-09",
+    "survey_hash": "b9eb806444"
+  },
+  {
+    "repo_id": "tencent/Hy3",
+    "downloads": 996249,
+    "likes": 992,
+    "last_modified": "2026-07-20",
+    "survey_hash": "c2b287b700"
+  },
+  {
+    "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "downloads": 963117,
+    "likes": 275,
+    "last_modified": "2026-08-24",
+    "survey_hash": "18626db55b"
+  },
+  {
+    "repo_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+    "downloads": 871937,
+    "likes": 440,
+    "last_modified": "2026-08-25",
+    "survey_hash": "be21e55c1d"
+  },
+  {
+    "repo_id": "farbodtavakkoli/OTel-2.0-LLM-31B-IT",
+    "downloads": 866862,
+    "likes": 32,
+    "last_modified": "2026-11-01",
+    "survey_hash": "8cdfb33159"
+  },
+  {
+    "repo_id": "ornith-ai/Ornith-1.0-9B",
+    "downloads": 822705,
+    "likes": 571,
+    "last_modified": "2026-06-25",
+    "survey_hash": "0ef7932a1d"
+  },
+  {
+    "repo_id": "poolside/Laguna-XS.2",
+    "downloads": 731033,
+    "likes": 320,
+    "last_modified": "2026-09-22",
+    "survey_hash": "c0b79154d3"
+  },
+  {
+    "repo_id": "poolside/Laguna-M.1",
+    "downloads": 694749,
+    "likes": 150,
+    "last_modified": "2026-07-14",
+    "survey_hash": "e35c51aace"
+  },
+  {
+    "repo_id": "poolside/Laguna-XS-2.1",
+    "downloads": 587106,
+    "likes": 270,
+    "last_modified": "2026-08-19",
+    "survey_hash": "8b0c10f2fe"
+  },
+  {
+    "repo_id": "ornith-ai/Ornith-1.5-9B",
+    "downloads": 570396,
+    "likes": 420,
+    "last_modified": "2026-08-23",
+    "survey_hash": "d2b306c5a4"
+  },
+  {
+    "repo_id": "poolside/Laguna-S-2.1",
+    "downloads": 488183,
+    "likes": 1080,
+    "last_modified": "2026-08-19",
+    "survey_hash": "f0ae8663a8"
+  },
+  {
+    "repo_id": "ornith-ai/Ornith-1.5-122B",
+    "downloads": 341712,
+    "likes": 227,
+    "last_modified": "2026-10-21",
+    "survey_hash": "d2b306c5a4"
+  },
+  {
+    "repo_id": "ornith-ai/Ornith-1.5-35B-A3B",
+    "downloads": 318548,
+    "likes": 797,
+    "last_modified": "2026-08-23",
+    "survey_hash": "4bad019e10"
+  },
+  {
+    "repo_id": "zai-org/GLM-5.2",
+    "downloads": 309982,
+    "likes": 5208,
+    "last_modified": "2026-09-01",
+    "survey_hash": "9208f5bb99"
+  },
+  {
+    "repo_id": "ornith-ai/Ornith-1.5-397B",
+    "downloads": 276441,
+    "likes": 101,
+    "last_modified": "2026-08-23",
+    "survey_hash": "0ef7932a1d"
+  },
+  {
+    "repo_id": "MiniMaxAI/MiniMax-M2.7",
+    "downloads": 225319,
+    "likes": 1261,
+    "last_modified": "2026-10-26",
+    "survey_hash": "5b3eede687"
+  },
+  {
+    "repo_id": "openbmb/MiniCPM5-1B",
+    "downloads": 222748,
+    "likes": 1180,
+    "last_modified": "2026-11-09",
+    "survey_hash": "ba68d50396"
+  },
+  {
+    "repo_id": "LiquidAI/LFM2.5-230M-Base",
+    "downloads": 221201,
+    "likes": 25,
+    "last_modified": "2026-06-16",
+    "survey_hash": "679281d159"
+  },
+  {
+    "repo_id": "swiss-ai/Apertus-8B-Instruct-2509",
+    "downloads": 191142,
+    "likes": 505,
+    "last_modified": "2026-07-17",
+    "survey_hash": "b2144f9724"
+  },
+  {
+    "repo_id": "ornith-ai/Ornith-1.0-397B",
+    "downloads": 186647,
+    "likes": 262,
+    "last_modified": "2026-06-25",
+    "survey_hash": "f54c154d3d"
+  },
+  {
+    "repo_id": "laion/delphi-1e22-9_7Bparams-160Btokens-base-wc386k_lr1e5-sft",
+    "downloads": 173649,
+    "likes": 0,
+    "last_modified": "2026-06-19",
+    "survey_hash": "ab1e6a2ed1"
+  },
+  {
+    "repo_id": "LiquidAI/LFM2.5-350M",
+    "downloads": 159463,
+    "likes": 445,
+    "last_modified": "2026-11-03",
+    "survey_hash": "103fff0ced"
+  },
+  {
+    "repo_id": "alibiserikbay/JevK5",
+    "downloads": 138159,
+    "likes": 27,
+    "last_modified": "2026-09-25",
+    "survey_hash": "f54c154d3d"
+  },
+  {
+    "repo_id": "allenai/Olmo-3-7B-Instruct",
+    "downloads": 131479,
+    "likes": 160,
+    "last_modified": "2026-06-25",
+    "survey_hash": "fb3259a720"
+  },
+  {
+    "repo_id": "trl-internal-testing/small-Qwen3ForCausalLM",
+    "downloads": 114585,
+    "likes": 0,
+    "last_modified": "2026-09-10",
+    "survey_hash": "b066ba71c1"
+  },
+  {
+    "repo_id": "empero-ai/Qwen3.8-4B-Distill",
+    "downloads": 112428,
+    "likes": 74,
+    "last_modified": "2026-08-15",
+    "survey_hash": "f54c154d3d"
+  },
+  {
+    "repo_id": "MiniMaxAI/MiniMax-M2",
+    "downloads": 110173,
+    "likes": 1512,
+    "last_modified": "2026-10-26",
+    "survey_hash": "6c37592a59"
+  },
+  {
+    "repo_id": "LiquidAI/LFM2.5-1.2B-Instruct",
+    "downloads": 105811,
+    "likes": 687,
+    "last_modified": "2026-11-03",
+    "survey_hash": "103fff0ced"
+  },
+  {
+    "repo_id": "LiquidAI/LFM3-1.7B",
+    "downloads": 103744,
+    "likes": 1812,
+    "last_modified": "2026-11-09",
+    "survey_hash": "f9a9c8dd4d"
+  },
+  {
+    "repo_id": "org2ai/Wald-4B",
+    "downloads": 95972,
+    "likes": 14,
+    "last_modified": "2026-10-12",
+    "survey_hash": "f54c154d3d"
+  },
+  {
+    "repo_id": "JackKozmo29/depguard-jev-style-1.5b",
+    "downloads": 92977,
+    "likes": 2,
+    "last_modified": "2026-10-05",
+    "survey_hash": "9755ed0c45"
+  },
+  {
+    "repo_id": "org2ai/Wald-26B-A4B",
+    "downloads": 92517,
+    "likes": 3,
+    "last_modified": "2026-10-10",
+    "survey_hash": "ad0bceafd1"
+  },
+  {
+    "repo_id": "Vxtzq/Crowd-v1",
+    "downloads": 90982,
+    "likes": 40,
+    "last_modified": "2026-11-16",
+    "survey_hash": "b066ba71c1"
+  },
+  {
+    "repo_id": "MemTensor/MemT-1.0-Nano",
+    "downloads": 89724,
+    "likes": 178,
+    "last_modified": "2026-10-20",
+    "survey_hash": "4768e6f757"
+  }
+]

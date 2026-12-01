@@ -1,0 +1,174 @@
+{
+  "description": "Repos from the 2026-11-16 top-500 text-generation scan that were not measured because the tokenizer failed to load or the chat template does not reference tool_calls.",
+  "n": 21,
+  "repos": [
+    {
+      "repo_id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "downloads": 2235061,
+      "likes": 4107,
+      "last_modified": "2026-08-01",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
+      "downloads": 1502470,
+      "likes": 3,
+      "last_modified": "2026-11-01",
+      "survey_hash": null,
+      "reason": "OSError('You are trying to access a gated repo.\\nMake sure to have access to it at https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA.\\n"
+    },
+    {
+      "repo_id": "deepseek-ai/DeepSeek-V4-Flash",
+      "downloads": 1185978,
+      "likes": 2402,
+      "last_modified": "2026-06-22",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "ConwayResearch/Underdog-Saluki-27B-1.0",
+      "downloads": 491346,
+      "likes": 717,
+      "last_modified": "2026-11-05",
+      "survey_hash": null,
+      "reason": "ValueError(\"Couldn't instantiate the backend tokenizer from one of: \\n(1) a `tokenizers` library serialization file, \\n(2) a slow tokenizer instance t"
+    },
+    {
+      "repo_id": "incoai/Qwen3.8-27B-DFlash2",
+      "downloads": 416795,
+      "likes": 301,
+      "last_modified": "2026-09-17",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "openbmb/MiniCPM5-2B-DSpark",
+      "downloads": 403923,
+      "likes": 57,
+      "last_modified": "2026-11-09",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "jialinyyzz/humanizer",
+      "downloads": 403339,
+      "likes": 2274,
+      "last_modified": "2026-10-15",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "0xSero/deepseek-v4-flash-0731-spark",
+      "downloads": 354002,
+      "likes": 53,
+      "last_modified": "2026-08-21",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "deepseek-ai/DeepSeek-V4-Pro",
+      "downloads": 318350,
+      "likes": 5716,
+      "last_modified": "2026-06-22",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "webAI-Official/TwIL-LM3",
+      "downloads": 255655,
+      "likes": 101,
+      "last_modified": "2026-10-08",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "microsoft/phi-4",
+      "downloads": 211829,
+      "likes": 2346,
+      "last_modified": "2026-07-14",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "RadixArk/Kimi-K3-DSpark",
+      "downloads": 208366,
+      "likes": 81,
+      "last_modified": "2026-08-16",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "deepseek-ai/DeepSeek-V4-Flash-DSpark",
+      "downloads": 184843,
+      "likes": 309,
+      "last_modified": "2026-07-04",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "Cactus-Compute/needle3",
+      "downloads": 182729,
+      "likes": 417,
+      "last_modified": "2026-11-05",
+      "survey_hash": null,
+      "reason": "ValueError(\"Couldn't instantiate the backend tokenizer from one of: \\n(1) a `tokenizers` library serialization file, \\n(2) a slow tokenizer instance t"
+    },
+    {
+      "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+      "downloads": 148159,
+      "likes": 449,
+      "last_modified": "2026-10-23",
+      "survey_hash": null,
+      "reason": "ValueError(\"Couldn't instantiate the backend tokenizer from one of: \\n(1) a `tokenizers` library serialization file, \\n(2) a slow tokenizer instance t"
+    },
+    {
+      "repo_id": "RadixArk/Qwen3.8-27B-DSpark",
+      "downloads": 139560,
+      "likes": 96,
+      "last_modified": "2026-08-29",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "litert-community/Qwen2.5-1.5B-Instruct",
+      "downloads": 112340,
+      "likes": 60,
+      "last_modified": "2026-11-10",
+      "survey_hash": null,
+      "reason": "ValueError(\"Couldn't instantiate the backend tokenizer from one of: \\n(1) a `tokenizers` library serialization file, \\n(2) a slow tokenizer instance t"
+    },
+    {
+      "repo_id": "openbmb/MiniCPM-V-4.7-35B-A3B-DSpark",
+      "downloads": 112224,
+      "likes": 27,
+      "last_modified": "2026-10-15",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "speakleash/Bielik-11B-v3.0-Instruct",
+      "downloads": 103623,
+      "likes": 160,
+      "last_modified": "2026-07-01",
+      "survey_hash": null,
+      "reason": "OSError('You are trying to access a gated repo.\\nMake sure to have access to it at https://huggingface.co/speakleash/Bielik-11B-v3.0-Instruct.\\n403 Cl"
+    },
+    {
+      "repo_id": "SupraLabs/Supra2-100M-Instruct",
+      "downloads": 98267,
+      "likes": 64,
+      "last_modified": "2026-08-05",
+      "survey_hash": null,
+      "reason": "no tool-call template"
+    },
+    {
+      "repo_id": "ThorOdinson246/nl2sh-1.5b-Q4_K_M",
+      "downloads": 95714,
+      "likes": 65,
+      "last_modified": "2026-08-15",
+      "survey_hash": null,
+      "reason": "ValueError(\"Couldn't instantiate the backend tokenizer from one of: \\n(1) a `tokenizers` library serialization file, \\n(2) a slow tokenizer instance t"
+    }
+  ]
+}
